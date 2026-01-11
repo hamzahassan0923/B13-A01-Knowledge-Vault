@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.wrapper {
+  margin: 0 auto;
+  width: 1170px;
+}
+
+p {
+  font-size: 16px;
+}
+
+.btn-primary {
+  color: #469165;
+  border-radius: 4px;
+  background: transparent;
+  border: 2px solid #469165;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-primary:hover {
+  border-radius: 4px;
+  background: #469165;
+  border: none;
+  color: white;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #469165;
+}
+
+nav {
+  width: 100%;
+  background: #ffffff;
+}
+
+.nav-bar {
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-links a {
+  text-decoration: none;
+  padding: 0 16px;
+  color: black;
+  font-weight: 500;
+}
+
+.hero-section {
+  background: url(./images/hero-bg.png);
+  background-size: cover;
+  text-align: center;
+  padding: 150px 0;
+}
+
+.access-badge {
+  display: flex;
+  justify-content: center;
+  color: #469165;
+  font-weight: 500;
+  align-items: center;
+  gap: 5px;
+  background-color: white;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 100px;
+  margin: 0 auto;
+}
+
+.hero-content {
+  margin: 16px 0;
+}
+
+.hero-content h1 {
+  font-size: 72px;
+  color: white;
+  line-height: 1.2;
+}
+
+.hero-content span {
+  color: #469165;
+}
+
+.hero-content p {
+  color: white;
+  margin: 8px auto;
+  width: 700px;
+  line-height: 2;
+}
+
+.hero-actions {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 32px 0;
+}
+
+.hero-actions button:first-child {
+  border-radius: 4px;
+  background: transparent;
+  color: white;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid white;
+}
+
+.hero-actions button:first-child:hover {
+  border-radius: 4px;
+  background: #469165;
+  border: none;
+  color: white;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #469165;
+}
+
+.hero-actions button:nth-child(2) {
+  border-radius: 4px;
+  background: transparent;
+  color: white;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid white;
+}
+
+.hero-actions button:nth-child(2):hover {
+  border-radius: 4px;
+  background: #469165;
+  border: none;
+  color: white;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #469165;
+}
