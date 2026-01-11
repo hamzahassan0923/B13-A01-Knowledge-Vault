@@ -243,3 +243,79 @@ nav {
   margin: 8px 0;
   gap: 10px;
 }
+
+.cta-section {
+  margin-bottom: 120px;
+}
+
+.cta-box {
+  background: rgba(247, 246, 242, 1);
+  border-radius: 12px;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.cta-box h2 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.cta-box p {
+  color: #627382;
+}
+
+.cta-box p:first-of-type {
+  width: 550px;
+  margin: 0 auto;
+  margin-bottom: 24px;
+}
+
+.cta-box button {
+  border-radius: 4px;
+  background: #469165;
+  border: 2px solid #469165;
+  color: white;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto;
+  margin-bottom: 16px;
+}
+
+.site-footer {
+  background: #001931;
+  padding-top: 120px;
+  color: white;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-main .footer-social p {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.footer-main .footer-social img {
+  height: 20px;
+  margin-right: 16px;
+}
+
+.site-footer hr {
+  background: rgba(229, 231, 235, 1);
+  border: none;
+  height: 1px;
+  opacity: 30%;
+  margin-top: 70px;
+}
+
+.footer-legal p {
+  text-align: center;
+  padding: 30px 0;
+}
